@@ -1,0 +1,18 @@
+{
+  "name": "daily-ai-agent",
+  "version": "1.0.0",
+  "description": "Personal daily AI agent using Azure OpenAI + Gmail",
+  "type": "module",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js",
+    "test": "node src/agent.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
